@@ -9,7 +9,7 @@ function translate(lang) {
     else if (el.hasAttribute("aria-label")) el.setAttribute("aria-label", el.dataset[lang]);
     else el.textContent = el.dataset[lang];
   }
-  document.title = document.querySelector(".brand").textContent + " · Jose Luis Landivar Scott";
+  document.title = document.querySelector(".brand").textContent + " · Jose L. Landivar Scott";
 }
 languages.forEach(button => button.addEventListener("click", () => {
   translate(button.lang);
