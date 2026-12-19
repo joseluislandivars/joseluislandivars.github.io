@@ -62,6 +62,8 @@ body:has(dialog[open]) { overflow:hidden }
 .video-heading span { font-size:13px; color:#58655f }
 .video-heading button { top:8px; right:8px; background:#edf1ed; box-shadow:none }
 video { display:block; width:100%; aspect-ratio:4/5; background:#0a1827 }
+.video-fallback { margin:0; padding:10px 16px 14px; font-size:14px; font-weight:600 }
+.video-fallback a { text-decoration:underline; text-underline-offset:3px }
 @media(max-height:480px) {
  #walkthrough { width:min(95vw,calc(94dvh * .8)); overflow:visible }
  .video-heading { height:0; padding:0; font-size:0 }
