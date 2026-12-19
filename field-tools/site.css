@@ -57,15 +57,18 @@ dialog::backdrop { background:#071612d9 }
 dialog img { display:block; max-width:95vw; max-height:94dvh; cursor:zoom-out }
 dialog button { position:absolute; top:10px; right:10px; background:white; border-radius:50%; width:38px; height:38px; font-size:25px; box-shadow:0 1px 6px #3333 }
 body:has(dialog[open]) { overflow:hidden }
-#walkthrough { width:min(95vw,calc((95dvh - 54px)*.8),720px); background:white; color:inherit }
+#walkthrough { position:fixed; inset:0; z-index:20; display:flex; align-items:center; justify-content:center; padding:16px; background:#071612d9 }
+#walkthrough[hidden] { display:none }
+.walkthrough-card { position:relative; width:min(95vw,calc((95dvh - 54px)*.8),720px); background:white; color:inherit; border-radius:14px; overflow:hidden }
+body.walkthrough-open { overflow:hidden }
 .video-heading { display:flex; height:54px; padding:0 52px 0 16px; gap:12px; align-items:center }
 .video-heading span { font-size:13px; color:#58655f }
-.video-heading button { top:8px; right:8px; background:#edf1ed; box-shadow:none }
-video { display:block; width:100%; aspect-ratio:4/5; background:#0a1827 }
+.video-heading button { position:absolute; top:8px; right:8px; background:#edf1ed; box-shadow:none; border-radius:50%; width:38px; height:38px; font-size:25px }
+.video-stage video, video { display:block; width:100%; aspect-ratio:4/5; background:#0a1827 }
 .video-fallback { margin:0; padding:10px 16px 14px; font-size:14px; font-weight:600 }
 .video-fallback a { text-decoration:underline; text-underline-offset:3px }
 @media(max-height:480px) {
- #walkthrough { width:min(95vw,calc(94dvh * .8)); overflow:visible }
+ .walkthrough-card { width:min(95vw,calc(94dvh * .8)); overflow:visible }
  .video-heading { height:0; padding:0; font-size:0 }
  .video-heading span { display:none }
  .video-heading button { right:-48px }
