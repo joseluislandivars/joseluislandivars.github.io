@@ -32,15 +32,37 @@ viewer.addEventListener("click", () => viewer.close());
 
 const walkthrough = document.querySelector("#walkthrough");
 const player = walkthrough.querySelector("video");
+const source = player.querySelector("source");
 const captions = player.querySelector("track");
+const fallback = walkthrough.querySelector(".video-fallback");
+const fallbackLink = fallback.querySelector("a");
+function mediaUrl(link, extension) {
+  const url = new URL(link.getAttribute("href"), location.href);
+  url.pathname = url.pathname.replace(/\.mp4$/i, extension);
+  return url.href;
+}
+function resetPlayer() {
+  player.pause();
+  source.removeAttribute("src");
+  captions.removeAttribute("src");
+  player.removeAttribute("src");
+  player.load();
+  fallback.hidden = true;
+}
 function openVideo(link, play) {
   document.querySelector("#video-title").textContent = link.closest("article").querySelector("h2").textContent;
-  captions.src = link.href.replace(/\.mp4$/, ".vtt");
-  player.src = link.href;
-  walkthrough.showModal();
+  fallback.hidden = true;
+  fallbackLink.href = link.href;
+  if (!walkthrough.open) walkthrough.showModal();
+  captions.src = mediaUrl(link, ".vtt");
+  source.src = mediaUrl(link, ".mp4");
+  player.preload = "metadata";
+  player.load();
   if (play) player.play().catch(() => { /* Native controls remain available. */ });
-  else player.preload = "metadata";
 }
+player.addEventListener("error", () => {
+  if (walkthrough.open && source.getAttribute("src")) fallback.hidden = false;
+});
 document.querySelectorAll(".watch").forEach(link => link.addEventListener("click", event => {
   if (event.metaKey || event.ctrlKey || !walkthrough.showModal) return;
   event.preventDefault();
@@ -51,10 +73,7 @@ walkthrough.addEventListener("click", event => {
   if (event.target === walkthrough) walkthrough.close();
 });
 walkthrough.addEventListener("close", () => {
-  player.pause();
-  player.removeAttribute("src");
-  captions.removeAttribute("src");
-  player.load();
+  resetPlayer();
   if (location.hash.startsWith("#watch-")) history.replaceState(null, "", location.pathname + location.search);
 });
 function openLinkedVideo() {
