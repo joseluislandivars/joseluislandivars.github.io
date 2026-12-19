@@ -18,8 +18,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="icon" type="image/svg+xml" sizes="any" href="mark.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<link rel="stylesheet" href="site.css">
-<script defer src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=2">
+<script defer src="site.js?v=2"></script>
 </head>
 <body>
 <header class="wrap">
@@ -36,14 +36,22 @@
 </section>
 <section id="tools" aria-label="Field tools" data-es="Herramientas de campo" data-pt="Ferramentas de campo">
 <article id="nadir">
- <a class="view" href="images/nadir-world.jpg"><img src="images/nadir-world.jpg" alt="Nadir world map with Try Santa Cruz de la Sierra" data-es="Mapa mundial de Nadir con la opción de probar Santa Cruz de la Sierra" data-pt="Mapa mundial do Nadir com a opção de explorar Santa Cruz de la Sierra" width="1640" height="1032"></a>
+ <div class="preview"><a class="view" href="images/nadir-world.jpg"><img src="images/nadir-world.jpg" alt="Nadir world map with Try Santa Cruz de la Sierra" data-es="Mapa mundial de Nadir con la opción de probar Santa Cruz de la Sierra" data-pt="Mapa mundial do Nadir com a opção de explorar Santa Cruz de la Sierra" width="1640" height="1032"></a>
+  <a class="watch" id="watch-nadir" href="videos/Nadir-English.mp4" aria-haspopup="dialog">
+   <span data-es="Ver video" data-pt="Ver vídeo">Watch video</span><span class="sr-only"> Nadir</span><span class="duration">0:25</span>
+  </a>
+ </div>
  <div><div class="tool-heading"><h2>Nadir</h2><span class="mode browser" data-es="Navegador" data-pt="Navegador">Browser</span></div>
  <p data-es="Compara imágenes satelitales y aéreas por fecha, resolución y nubosidad." data-pt="Compare imagens de satélite e aéreas por data, resolução e cobertura de nuvens.">Compare satellite and aerial imagery by date, resolution and cloud cover.</p>
  <div class="links"><a class="primary" href="https://nadir.apps.grok.bot/" data-es="Abrir Nadir" data-pt="Abrir Nadir">Open Nadir</a>
  <a href="https://github.com/joseluislandivars/nadir">GitHub</a></div></div>
 </article>
 <article id="fieldyield">
- <a class="view" href="images/fieldyield.jpg"><img src="images/fieldyield.jpg" alt="FieldYield · NDVI" width="1440" height="930"></a>
+ <div class="preview"><a class="view" href="images/fieldyield.jpg"><img src="images/fieldyield.jpg" alt="FieldYield · NDVI" width="1440" height="930"></a>
+  <a class="watch" id="watch-fieldyield" href="videos/FieldYield-English.mp4" aria-haspopup="dialog">
+   <span data-es="Ver video" data-pt="Ver vídeo">Watch video</span><span class="sr-only"> FieldYield</span><span class="duration">0:36</span>
+  </a>
+ </div>
  <div><div class="tool-heading"><h2>FieldYield</h2><span class="mode browser" data-es="Navegador" data-pt="Navegador">Browser</span></div>
  <p data-es="Dibuja un lote para estimar el rendimiento con imágenes de Sentinel-2 y datos de cosechas anteriores. FieldYield solo se ha probado en algodón." data-pt="Desenhe um talhão para estimar a produtividade com imagens do Sentinel-2 e dados de safras anteriores. O FieldYield foi testado apenas em algodão.">Draw a field to estimate yield from Sentinel-2 imagery and past harvests. FieldYield has been tested only on cotton.</p>
  <p class="crop-note"><strong data-es="Los valores predeterminados de Texas son solo para fibra de algodón." data-pt="Os valores padrão do Texas são apenas para algodão em pluma.">The Texas defaults are for cotton lint only.</strong> <span data-es="Para otro cultivo, selecciona solo los años en que lo sembraste en ese lote e ingresa el rendimiento de cada cosecha." data-pt="Para outra cultura, selecione apenas os anos em que a cultivou nesse talhão e informe a produtividade de cada safra.">For another crop, select only the years you grew it in that field and enter the yield for each past harvest.</span></p>
@@ -51,14 +59,22 @@
  <a href="https://github.com/joseluislandivars/fieldyield">GitHub</a></div></div>
 </article>
 <article id="parcel">
- <a class="view" href="images/parcel.png"><img src="images/parcel.png" alt="Parcel · 12 plots" data-es="Parcel · 12 parcelas" data-pt="Parcel · 12 parcelas" width="1440" height="900" loading="lazy"></a>
+ <div class="preview"><a class="view" href="images/parcel.png"><img src="images/parcel.png" alt="Parcel · 12 plots" data-es="Parcel · 12 parcelas" data-pt="Parcel · 12 parcelas" width="1440" height="900" loading="lazy"></a>
+  <a class="watch" id="watch-parcel" href="videos/Parcel-English.mp4" aria-haspopup="dialog">
+   <span data-es="Ver video" data-pt="Ver vídeo">Watch video</span><span class="sr-only"> Parcel</span><span class="duration">0:33</span>
+  </a>
+ </div>
  <div><div class="tool-heading"><h2>Parcel</h2><span class="mode" data-es="Local" data-pt="Local">Local</span></div>
  <p data-es="Los errores de georreferenciación pueden desplazar los límites de las parcelas con respecto a las plantas. Parcel realinea los límites en cada ortomosaico de dron para que las mediciones de fenotipado correspondan a la parcela correcta." data-pt="Erros de georreferenciamento podem deslocar os limites das parcelas em relação às plantas. O Parcel realinha os limites em cada ortomosaico de drone para que as medições de fenotipagem correspondam à parcela correta.">Georeferencing errors can shift plot boundaries away from the plants. Parcel realigns the boundaries on each drone orthomosaic so measurements come from the right plot, improving phenotyping accuracy.</p>
  <div class="links"><a class="primary" href="https://github.com/joseluislandivars/parcel/archive/refs/heads/main.zip" data-es="Descargar ZIP" data-pt="Baixar ZIP">Download ZIP</a>
  <a href="https://github.com/joseluislandivars/parcel">GitHub</a></div></div>
 </article>
 <article id="plot">
- <a class="view" href="images/plot.png"><img src="images/plot.png" alt="Plot · canopy measurements" data-es="Plot · mediciones del dosel" data-pt="Plot · medições do dossel" width="1440" height="900" loading="lazy"></a>
+ <div class="preview"><a class="view" href="images/plot.png"><img src="images/plot.png" alt="Plot · canopy measurements" data-es="Plot · mediciones del dosel" data-pt="Plot · medições do dossel" width="1440" height="900" loading="lazy"></a>
+  <a class="watch" id="watch-plot" href="videos/Plot-English.mp4" aria-haspopup="dialog">
+   <span data-es="Ver video" data-pt="Ver vídeo">Watch video</span><span class="sr-only"> Plot</span><span class="duration">0:30</span>
+  </a>
+ </div>
  <div><div class="tool-heading"><h2>Plot</h2><span class="mode" data-es="Local" data-pt="Local">Local</span></div>
  <p data-es="Mide longitud, ancho, área y cobertura verde del dosel por parcela. Usa el campo de ejemplo local para explorar la tabla y descargar los resultados." data-pt="Meça comprimento, largura, área e cobertura verde do dossel por parcela. Use o campo de exemplo local para explorar a tabela e baixar os resultados.">Measure canopy length, width, area and green cover for every plot. Use the local sample field to explore the results table and download measurements.</p>
  <div class="links"><a class="primary" href="https://github.com/joseluislandivars/plot/archive/refs/heads/main.zip" data-es="Descargar ZIP" data-pt="Baixar ZIP">Download ZIP</a>
@@ -76,5 +92,13 @@
 </section>
 </main>
 <footer class="wrap"><p data-es="Desarrollado por Jose L. Landivar Scott. Estos proyectos personales no están afiliados a Texas A&amp;M AgriLife Research ni cuentan con su respaldo." data-pt="Desenvolvido por Jose L. Landivar Scott. Estes projetos pessoais não têm vínculo nem endosso da Texas A&amp;M AgriLife Research.">Developed by Jose L. Landivar Scott. These personal projects are not affiliated with or endorsed by Texas A&amp;M AgriLife Research.</p></footer>
-<dialog><button aria-label="Close" data-es="Cerrar" data-pt="Fechar">×</button><img alt=""></dialog>
+<dialog id="screenshot"><button aria-label="Close" data-es="Cerrar" data-pt="Fechar">×</button><img alt=""></dialog>
+<dialog id="walkthrough" aria-labelledby="video-title">
+ <div class="video-heading">
+  <strong id="video-title"></strong>
+  <span data-es="Audio en inglés" data-pt="Áudio em inglês">English audio</span>
+  <button aria-label="Close" data-es="Cerrar" data-pt="Fechar">×</button>
+ </div>
+ <video controls playsinline preload="none" aria-labelledby="video-title"><track kind="captions" srclang="en" label="English"></video>
+</dialog>
 </body></html>
