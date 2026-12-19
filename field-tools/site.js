@@ -31,54 +31,75 @@ document.querySelectorAll(".view").forEach(link => link.addEventListener("click"
 viewer.addEventListener("click", () => viewer.close());
 
 const walkthrough = document.querySelector("#walkthrough");
-const player = walkthrough.querySelector("video");
-const source = player.querySelector("source");
-const captions = player.querySelector("track");
-const fallback = walkthrough.querySelector(".video-fallback");
-const fallbackLink = fallback.querySelector("a");
-function mediaUrl(link, extension) {
-  const url = new URL(link.getAttribute("href"), location.href);
-  url.pathname = url.pathname.replace(/\.mp4$/i, extension);
-  return url.href;
+const stage = walkthrough.querySelector(".video-stage");
+const closeButton = walkthrough.querySelector("button");
+const fallbackLink = walkthrough.querySelector(".video-fallback a");
+let player = null;
+let lastFocus = null;
+function mediaUrl(link) {
+  return new URL(link.getAttribute("href"), location.href).href;
 }
-function resetPlayer() {
+function destroyPlayer() {
+  if (!player) return;
   player.pause();
-  source.removeAttribute("src");
-  captions.removeAttribute("src");
   player.removeAttribute("src");
   player.load();
-  fallback.hidden = true;
+  player.remove();
+  player = null;
+  stage.replaceChildren();
+}
+function closeWalkthrough() {
+  if (walkthrough.hidden) return;
+  destroyPlayer();
+  walkthrough.hidden = true;
+  document.body.classList.remove("walkthrough-open");
+  if (location.hash.startsWith("#watch-")) history.replaceState(null, "", location.pathname + location.search);
+  if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  lastFocus = null;
 }
 function openVideo(link, play) {
-  document.querySelector("#video-title").textContent = link.closest("article").querySelector("h2").textContent;
-  fallback.hidden = true;
+  const article = link.closest("article");
+  const poster = article.querySelector(".view img");
+  document.querySelector("#video-title").textContent = article.querySelector("h2").textContent;
   fallbackLink.href = link.href;
-  if (!walkthrough.open) walkthrough.showModal();
-  captions.src = mediaUrl(link, ".vtt");
-  source.src = mediaUrl(link, ".mp4");
-  player.preload = "metadata";
-  player.load();
+  destroyPlayer();
+  player = document.createElement("video");
+  player.controls = true;
+  player.playsInline = true;
+  player.setAttribute("playsinline", "");
+  player.setAttribute("webkit-playsinline", "");
+  player.preload = "auto";
+  player.setAttribute("aria-labelledby", "video-title");
+  if (poster) player.poster = poster.currentSrc || poster.src;
+  player.src = mediaUrl(link);
+  player.addEventListener("error", () => { fallbackLink.hidden = false; });
+  stage.appendChild(player);
+  if (walkthrough.hidden) {
+    lastFocus = document.activeElement;
+    walkthrough.hidden = false;
+    document.body.classList.add("walkthrough-open");
+  }
   if (play) player.play().catch(() => { /* Native controls remain available. */ });
+  if (document.activeElement !== closeButton) closeButton.focus();
 }
-player.addEventListener("error", () => {
-  if (walkthrough.open && source.getAttribute("src")) fallback.hidden = false;
-});
 document.querySelectorAll(".watch").forEach(link => link.addEventListener("click", event => {
-  if (event.metaKey || event.ctrlKey || !walkthrough.showModal) return;
+  if (event.metaKey || event.ctrlKey) return;
   event.preventDefault();
   openVideo(link, true);
 }));
-walkthrough.querySelector("button").addEventListener("click", () => walkthrough.close());
+closeButton.addEventListener("click", closeWalkthrough);
 walkthrough.addEventListener("click", event => {
-  if (event.target === walkthrough) walkthrough.close();
+  if (event.target === walkthrough) closeWalkthrough();
 });
-walkthrough.addEventListener("close", () => {
-  resetPlayer();
-  if (location.hash.startsWith("#watch-")) history.replaceState(null, "", location.pathname + location.search);
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && !walkthrough.hidden) {
+    event.preventDefault();
+    closeWalkthrough();
+  }
 });
 function openLinkedVideo() {
   const link = document.getElementById(location.hash.slice(1));
-  if (link?.matches(".watch") && walkthrough.showModal) openVideo(link, false);
+  if (link?.matches(".watch")) openVideo(link, false);
 }
 window.addEventListener("hashchange", openLinkedVideo);
 openLinkedVideo();
