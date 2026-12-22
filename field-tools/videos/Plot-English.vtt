@@ -9,42 +9,43 @@ How large are your breeding plots?
 Choose your language at the top left.
 
 3
-00:00:04.479 --> 00:00:06.456
-In Plot, load your plot boundaries.
+00:00:04.479 --> 00:00:07.374
+In Plot, choose your units and
+load the plot boundaries.
 
 4
-00:00:06.676 --> 00:00:09.351
-Add the drone mosaic and
+00:00:07.594 --> 00:00:10.997
+Add an RGB orthomosaic and
 a canopy height model.
 
 5
-00:00:09.571 --> 00:00:12.049
-Review the settings suggested
-for your field.
+00:00:11.217 --> 00:00:15.370
+Plot suggests settings from your files.
+You can adjust them to suit your trial.
 
 6
-00:00:12.269 --> 00:00:13.410
-Then click Measure.
+00:00:15.590 --> 00:00:16.495
+Click Measure.
 
 7
-00:00:13.630 --> 00:00:15.460
+00:00:16.715 --> 00:00:18.545
 The blue lines show canopy length.
 
 8
-00:00:15.680 --> 00:00:19.983
-In plot 429, the canopy spans
-5.1 square meters.
+00:00:18.765 --> 00:00:25.884
+In plot 429, the canopy measures
+4.12 meters long and covers 5.1 square meters.
 
 9
-00:00:20.203 --> 00:00:24.825
+00:00:26.104 --> 00:00:29.596
 Breeders can use these measurements
-to check harvested area before adjusting yield.
+to adjust yield estimates.
 
 10
-00:00:25.045 --> 00:00:28.444
-Download the measurements
-for all 80 plots as a CSV.
+00:00:29.816 --> 00:00:33.457
+Click CSV to download results
+for all 80 plots.
 
 11
-00:00:28.664 --> 00:00:30.855
+00:00:33.677 --> 00:00:35.868
 Run Plot locally from Field Tools.

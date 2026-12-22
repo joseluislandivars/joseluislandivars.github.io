@@ -5,53 +5,61 @@ WEBVTT
 Can satellites estimate your cotton yield?
 
 2
-00:00:02.640 --> 00:00:05.189
-In FieldYield, upload your
-field boundary.
+00:00:02.717 --> 00:00:05.121
+Open FieldYield and choose your language.
 
 3
-00:00:05.580 --> 00:00:08.368
-Enter the planting date and
-the years you grew cotton.
+00:00:05.361 --> 00:00:08.019
+Draw the field on the map, or upload its boundary.
 
 4
-00:00:08.530 --> 00:00:10.349
-Check Use entered date
-to keep it.
+00:00:08.259 --> 00:00:11.772
+Choose the crop and enter your best estimate of the planting date.
 
 5
-00:00:10.730 --> 00:00:14.684
-Choose any of the five vegetation
-indices to compare crop growth.
+00:00:12.012 --> 00:00:15.601
+FieldYield uses satellite imagery to refine that date.
 
 6
-00:00:15.460 --> 00:00:18.227
-In Texas, NASS offers
-statewide averages.
+00:00:15.841 --> 00:00:19.823
+Select Use entered date to keep your exact date for the target season.
 
 7
-00:00:18.530 --> 00:00:20.234
-For your records, choose Field.
+00:00:20.063 --> 00:00:23.982
+Include the target year and at least two earlier years with the same crop.
 
 8
-00:00:20.690 --> 00:00:23.307
-Enter each year’s yield
-in pounds per acre.
+00:00:24.222 --> 00:00:26.272
+Check season length and cloud cover.
 
 9
-00:00:23.950 --> 00:00:25.233
-Click Estimate yield.
+00:00:26.512 --> 00:00:29.220
+Choose a vegetation index and your yield unit.
 
 10
-00:00:25.580 --> 00:00:28.752
-This example gives
-1,009 pounds per acre.
+00:00:29.460 --> 00:00:33.251
+If records are missing, Texas NASS offers statewide averages.
 
 11
-00:00:28.970 --> 00:00:31.758
-Click Download PNG
-to save the chart.
+00:00:33.491 --> 00:00:35.490
+For your own records, select Field.
 
 12
-00:00:32.320 --> 00:00:34.365
+00:00:35.730 --> 00:00:38.624
+Enter each earlier year's yield in pounds per acre.
+
+13
+00:00:38.864 --> 00:00:40.147
+Click Estimate yield.
+
+14
+00:00:40.387 --> 00:00:44.028
+This example estimated 1,009 pounds per acre.
+
+15
+00:00:44.268 --> 00:00:47.056
+Click Download PNG to save the chart.
+
+16
+00:00:47.296 --> 00:00:49.341
 Try FieldYield free in your browser.

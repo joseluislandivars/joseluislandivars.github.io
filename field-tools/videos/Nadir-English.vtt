@@ -5,36 +5,45 @@ WEBVTT
 Need a clear satellite image of your field?
 
 2
-00:00:02.660 --> 00:00:05.960
-In Nadir, enter a place name
-or paste your coordinates.
+00:00:02.696 --> 00:00:04.823
+Open Nadir and choose your language.
 
 3
-00:00:06.100 --> 00:00:07.861
-Press Enter to search the area.
+00:00:05.063 --> 00:00:07.701
+Enter a place name or paste your coordinates.
 
 4
-00:00:08.000 --> 00:00:10.520
-Here, I’ll choose July 2024
+00:00:07.941 --> 00:00:09.764
+Press Enter to search this area.
 
 5
-00:00:10.720 --> 00:00:12.804
-and limit cloud cover to 10%.
+00:00:10.004 --> 00:00:13.667
+Click Draw a field. Drag a rectangle around the area you want.
 
 6
-00:00:13.040 --> 00:00:16.212
-Click the info icon next to
-a Sentinel-2 image.
+00:00:13.907 --> 00:00:17.762
+Set the start and end dates. I'll use July 2024.
 
 7
-00:00:16.450 --> 00:00:18.235
-Check the date and resolution,
+00:00:18.002 --> 00:00:20.278
+Set the cloud cover limit to 10%.
 
 8
-00:00:18.420 --> 00:00:21.059
-Choose Area, then Visual
-for a color image.
+00:00:20.517 --> 00:00:24.692
+Scroll down and click the info icon beside a Sentinel-2 image.
 
 9
-00:00:21.500 --> 00:00:23.308
+00:00:24.932 --> 00:00:26.743
+Check the date and resolution.
+
+10
+00:00:26.983 --> 00:00:28.605
+Scroll down and choose Area.
+
+11
+00:00:28.845 --> 00:00:31.782
+Click Visual to download a color image of your area.
+
+12
+00:00:32.022 --> 00:00:33.831
 Try Nadir free in your browser.
