@@ -1,0 +1,39 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.750
+Can you map a whole trial
+from one drone flight?
+
+00:00:03.800 --> 00:00:07.650
+In Trace, open your drone image
+and choose Plots.
+
+00:00:07.700 --> 00:00:12.650
+If the plots are tilted, drag with the
+right mouse button to line them up.
+
+00:00:12.700 --> 00:00:14.800
+Click Select area.
+
+00:00:14.850 --> 00:00:19.950
+Draw a rectangle around the trial,
+leaving the border rows outside.
+
+00:00:20.000 --> 00:00:24.650
+Choose where numbering starts,
+then click Delineate.
+
+00:00:24.700 --> 00:00:27.100
+Trace outlines all 80 plots.
+
+00:00:27.150 --> 00:00:30.270
+Check the numbers
+against your field book.
+
+00:00:30.320 --> 00:00:35.610
+If the plants are too small to see
+clearly, wait for the next flight.
+
+00:00:35.660 --> 00:00:40.500
+Once the outlines look right,
+save them as a shapefile.
