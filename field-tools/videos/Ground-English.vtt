@@ -1,0 +1,42 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.350
+How do you map the ground
+beneath a crop?
+
+00:00:03.400 --> 00:00:06.850
+In Ground, open your
+digital surface model.
+
+00:00:06.900 --> 00:00:10.850
+Add the matching drone image
+to help spot bare soil.
+
+00:00:10.900 --> 00:00:13.250
+Click Find ground points.
+
+00:00:13.300 --> 00:00:17.150
+Check that the dots fall on soil
+between the plots.
+
+00:00:17.200 --> 00:00:21.950
+Click a dot to remove it,
+or click bare soil to add one.
+
+00:00:22.000 --> 00:00:24.750
+Click Interpolate DTM.
+
+00:00:24.800 --> 00:00:28.250
+Ground connects the points
+to build a terrain model.
+
+00:00:28.300 --> 00:00:31.050
+Choose CHM to see canopy height.
+
+00:00:31.100 --> 00:00:34.950
+Ground subtracts the terrain
+from the surface.
+
+00:00:35.000 --> 00:00:40.500
+Save both maps as GeoTIFFs,
+and the points as GeoJSON.

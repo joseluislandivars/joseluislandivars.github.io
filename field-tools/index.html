@@ -5,12 +5,12 @@
 <meta name="author" content="Jose L. Landivar Scott">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Field tools · Jose L. Landivar Scott</title>
-<meta name="description" content="Explore Nadir, FieldYield, Parcel, Plot and Trace. Find satellite imagery, estimate yield, draw and align research plot boundaries and measure canopy from drone imagery.">
+<meta name="description" content="Explore Nadir, FieldYield, Parcel, Plot, Trace and Ground. Find satellite imagery, estimate yield, draw and align research plot boundaries and map terrain and canopy height from drone imagery.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://joseluislandivars.github.io/field-tools/">
 <meta property="og:url" content="https://joseluislandivars.github.io/field-tools/">
 <meta property="og:title" content="Tools for field research | Jose L. Landivar Scott">
-<meta property="og:description" content="Try Nadir, FieldYield, Parcel, Plot and Trace in English, Spanish or Portuguese. Open Nadir and FieldYield in your browser. Run Parcel, Plot and Trace locally.">
+<meta property="og:description" content="Try Nadir, FieldYield, Parcel, Plot, Trace and Ground in English, Spanish or Portuguese. Open Nadir and FieldYield in your browser. Run Parcel, Plot, Trace and Ground locally.">
 <meta property="og:image" content="https://joseluislandivars.github.io/field-tools/images/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -19,7 +19,7 @@
 <link rel="icon" type="image/svg+xml" sizes="any" href="mark.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="stylesheet" href="site.css?v=4">
-<script defer src="site.js?v=4"></script>
+<script defer src="site.js?v=5"></script>
 </head>
 <body>
 <header class="wrap">
@@ -91,9 +91,20 @@
  <div class="links"><a class="primary" href="https://github.com/joseluislandivars/trace/archive/refs/heads/main.zip" data-es="Descargar ZIP" data-pt="Baixar ZIP">Download ZIP</a>
  <a href="https://github.com/joseluislandivars/trace">GitHub</a></div></div>
 </article>
+<article id="ground">
+ <div class="preview"><a class="view" href="images/ground.jpg?v=e4f80aa3dc"><img src="images/ground.jpg?v=e4f80aa3dc" alt="Ground · Ground points on exposed soil between plots" data-es="Ground · Puntos de suelo entre las parcelas" data-pt="Ground · Pontos de solo entre as parcelas" width="1440" height="900" loading="lazy"></a>
+  <a class="watch" id="watch-ground" href="videos/Ground-English.mp4?v=cf66be3d1d" data-captions="videos/Ground-English.vtt?v=21dae248b0" aria-haspopup="dialog">
+   <span data-es="Ver video" data-pt="Ver vídeo">Watch video</span><span class="sr-only"> Ground</span><span class="duration">0:44</span>
+  </a>
+ </div>
+ <div><div class="tool-heading"><h2>Ground</h2><span class="mode" data-es="Local" data-pt="Local">Local</span></div>
+ <p data-es="Crea mapas del terreno y de la altura del dosel a partir de un modelo digital de superficie (DSM). Revisa los puntos de suelo en un ortomosaico RGB opcional y exporta el DTM y el CHM en formato GeoTIFF." data-pt="Crie mapas do terreno e da altura do dossel a partir de um modelo digital de superfície (DSM). Confira os pontos de solo em um ortomosaico RGB opcional e exporte o DTM e o CHM em formato GeoTIFF.">Map terrain and canopy height from a drone surface model (DSM). Review ground points on an optional RGB orthomosaic, then export the terrain (DTM) and canopy height (CHM) maps as GeoTIFFs.</p>
+ <div class="links"><a class="primary" href="https://github.com/joseluislandivars/ground/archive/refs/heads/main.zip" data-es="Descargar ZIP" data-pt="Baixar ZIP">Download ZIP</a>
+ <a href="https://github.com/joseluislandivars/ground">GitHub</a></div></div>
+</article>
 </section>
 <section id="setup">
-<h2 data-es="Ejecuta Parcel, Plot y Trace en tu equipo" data-pt="Execute o Parcel, o Plot e o Trace no seu computador">Run Parcel, Plot and Trace locally</h2>
+<h2 data-es="Ejecuta Parcel, Plot, Trace y Ground en tu equipo" data-pt="Execute o Parcel, o Plot, o Trace e o Ground no seu computador">Run Parcel, Plot, Trace and Ground locally</h2>
 <p data-es="Procesar ortomosaicos grandes requiere memoria y potencia de cálculo. Usa una computadora de escritorio o portátil. La primera instalación necesita internet y puede tardar unos minutos." data-pt="Processar ortomosaicos grandes exige memória e capacidade de processamento. Use um computador ou notebook. A primeira instalação requer internet e pode levar alguns minutos.">Large mosaics take memory and processing power. Use a desktop or laptop. The first launch needs internet access and may take a few minutes.</p>
 <ol>
 <li data-es="Descarga y descomprime el ZIP de la herramienta." data-pt="Baixe e descompacte o ZIP da ferramenta.">Download and extract the ZIP for your tool.</li>
@@ -102,7 +113,7 @@
 </ol>
 </section>
 </main>
-<footer class="wrap"><p><span data-es="Imágenes de dron de Parcel, Plot y Trace" data-pt="Imagens de drone do Parcel, do Plot e do Trace">Parcel, Plot and Trace drone imagery</span> · <a href="https://doi.org/10.5281/zenodo.23529043">PHENOWEX, Sajjad et al. (2026)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <span data-es="Se usaron 80 parcelas de Chipre. Para Parcel desplazamos los límites 25 cm al norte. Para Plot calculamos la altura del dosel a partir de los modelos de superficie y terreno." data-pt="Usamos 80 parcelas em Chipre. Para o Parcel, deslocamos os limites 25 cm para o norte. Para o Plot, calculamos a altura do dossel a partir dos modelos de superfície e terreno.">We used 80 plots in Cyprus, shifted boundaries 25 cm north for Parcel and derived canopy height from surface and terrain models for Plot. Trace shows new boundaries on a cropped, rotated view of the mosaic.</span></p>
+<footer class="wrap"><p><span data-es="Imágenes de dron de Parcel, Plot, Trace y Ground" data-pt="Imagens de drone do Parcel, do Plot, do Trace e do Ground">Parcel, Plot, Trace and Ground drone imagery</span> · <a href="https://doi.org/10.5281/zenodo.23529043">PHENOWEX, Sajjad et al. (2026)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <span data-es="Se usaron 80 parcelas de Chipre. Para Parcel desplazamos los límites 25 cm al norte. Para Plot calculamos la altura del dosel a partir de los modelos de superficie y terreno. Trace muestra los límites en una vista recortada y girada. Ground usa la imagen recortada y el modelo de superficie remuestreado para estimar el terreno y la altura del dosel." data-pt="Usamos 80 parcelas em Chipre. Para o Parcel, deslocamos os limites 25 cm para o norte. Para o Plot, calculamos a altura do dossel a partir dos modelos de superfície e terreno. O Trace mostra os limites em uma vista recortada e girada. O Ground usa a imagem recortada e o modelo de superfície reamostrado para estimar o terreno e a altura do dossel.">We used 80 plots in Cyprus, shifted boundaries 25 cm north for Parcel and derived canopy height from surface and terrain models for Plot. Trace shows new boundaries on a cropped, rotated view of the mosaic. Ground uses the cropped image and a resampled surface model to estimate terrain and canopy height.</span></p>
 <p data-es="Desarrollado por Jose L. Landivar Scott. Estos proyectos personales no están afiliados a Texas A&amp;M AgriLife Research ni cuentan con su respaldo." data-pt="Desenvolvido por Jose L. Landivar Scott. Estes projetos pessoais não têm vínculo nem endosso da Texas A&amp;M AgriLife Research.">Developed by Jose L. Landivar Scott. These personal projects are not affiliated with or endorsed by Texas A&amp;M AgriLife Research.</p></footer>
 <dialog id="screenshot"><button aria-label="Close" data-es="Cerrar" data-pt="Fechar">×</button><img alt=""></dialog>
 <div id="walkthrough" role="dialog" aria-modal="true" aria-labelledby="video-title" hidden>

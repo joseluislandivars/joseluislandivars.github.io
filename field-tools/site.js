@@ -71,6 +71,14 @@ function openVideo(link, play) {
   player.preload = "auto";
   player.setAttribute("aria-labelledby", "video-title");
   if (poster) player.poster = poster.currentSrc || poster.src;
+  if (link.dataset.captions) {
+    const track = document.createElement("track");
+    track.kind = "captions";
+    track.label = "English";
+    track.srclang = "en";
+    track.src = link.dataset.captions;
+    player.appendChild(track);
+  }
   player.src = mediaUrl(link);
   player.addEventListener("error", () => { fallbackLink.hidden = false; });
   stage.appendChild(player);
